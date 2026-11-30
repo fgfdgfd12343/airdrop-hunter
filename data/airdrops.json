@@ -1,139 +1,5 @@
 [
   {
-    "id": "berachain",
-    "name": "Berachain",
-    "token": "BERA",
-    "chain": "Berachain",
-    "status": "active",
-    "estimatedValue": "$300-1500",
-    "difficulty": "medium",
-    "endDate": "2026-11-30",
-    "officialSite": "https://berachain.com",
-    "officialTwitter": "https://twitter.com/berachain",
-    "description": "Berachain is an EVM-compatible L1 with innovative liquidity proof of stake. Testnet users may qualify for BERA airdrops.",
-    "requirements": [
-      "Use Berachain testnet",
-      "Complete testnet transactions",
-      "Provide liquidity on testnet DEXs",
-      "Engage with community"
-    ],
-    "tutorial": {
-      "steps": [
-        {
-          "title": "Add Berachain testnet to wallet",
-          "description": "Configure MetaMask with Berachain testnet RPC.",
-          "links": [
-            {
-              "text": "Berachain Docs",
-              "url": "https://docs.berachain.com"
-            }
-          ]
-        },
-        {
-          "title": "Get testnet BERA",
-          "description": "Use the Berachain faucet to claim testnet tokens.",
-          "links": [
-            {
-              "text": "Berachain Faucet",
-              "url": "https://artio.faucet.berachain.com"
-            }
-          ],
-          "estimatedCost": "Free"
-        },
-        {
-          "title": "Use testnet dApps",
-          "description": "Swap on BEX DEX, provide liquidity, mint Beras (NFTs), or try other testnet apps.",
-          "links": [
-            {
-              "text": "BEX DEX",
-              "url": "https://artio.bex.berachain.com"
-            }
-          ],
-          "tips": "Testnet participation often rewarded generously"
-        }
-      ]
-    },
-    "risks": [
-      "Testnet only - mainnet launch date TBA",
-      "Airdrop criteria not finalized",
-      "High hype - may be competitive"
-    ],
-    "lastUpdated": "2026-11-29",
-    "latestSignal": {
-      "title": "10xTVL GrowthGrew TVL from $30m to $300m after integrating Proof of Liquidity incentives, with peak TVL of >$1B. Open Dolomite",
-      "summaryZh": "自动检测到 Berachain 官方站点出现新的流动性 / 奖励相关信号，建议优先查看原文并人工确认是否涉及空投、积分、任务或奖励规则更新。",
-      "url": "https://dolomite.io/",
-      "sourcePage": "https://www.berachain.com/",
-      "score": 2,
-      "detectedAt": "2026-07-22"
-    }
-  },
-  {
-    "id": "fuel-network",
-    "name": "Fuel Network",
-    "token": "FUEL",
-    "chain": "Modular Execution Layer",
-    "status": "active",
-    "estimatedValue": "$300-1500",
-    "difficulty": "hard",
-    "endDate": "2026-11-30",
-    "officialSite": "https://fuel.network",
-    "officialTwitter": "https://twitter.com/FuelLabs",
-    "description": "Fuel is the fastest modular execution layer. Testnet users and developers may qualify for airdrops when mainnet launches.",
-    "requirements": [
-      "Use Fuel testnet",
-      "Complete testnet transactions",
-      "Deploy a Sway smart contract (advanced)",
-      "Provide feedback to developers"
-    ],
-    "tutorial": {
-      "steps": [
-        {
-          "title": "Set up Fuel wallet",
-          "description": "Install the Fuel wallet browser extension and connect to the testnet.",
-          "links": [
-            {
-              "text": "Fuel Wallet",
-              "url": "https://wallet.fuel.network"
-            }
-          ]
-        },
-        {
-          "title": "Get testnet tokens",
-          "description": "Use the Fuel faucet to claim testnet tokens for transactions.",
-          "links": [
-            {
-              "text": "Fuel Faucet",
-              "url": "https://faucet.fuel.network"
-            }
-          ],
-          "estimatedCost": "Free (testnet)"
-        },
-        {
-          "title": "Use Fuel testnet dApps",
-          "description": "Try DEXs, NFT minting, or other testnet apps. Make diverse transactions.",
-          "tips": "Testnet activity often rewarded in crypto"
-        },
-        {
-          "title": "Learn Sway (optional)",
-          "description": "Fuel's smart contract language. Developers deploying contracts may get higher rewards.",
-          "links": [
-            {
-              "text": "Sway Docs",
-              "url": "https://fuellabs.github.io/sway"
-            }
-          ]
-        }
-      ]
-    },
-    "risks": [
-      "Testnet only - no mainnet yet",
-      "Technical knowledge helpful",
-      "Airdrop not officially confirmed"
-    ],
-    "lastUpdated": "2026-11-29"
-  },
-  {
     "id": "eigenlayer",
     "name": "EigenLayer",
     "token": "EIGEN",
@@ -191,7 +57,7 @@
       "High capital requirement",
       "Withdrawal delays may apply"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "metamask-snap",
@@ -246,7 +112,7 @@
       "Beta software may have bugs",
       "No guarantee of airdrop"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "linea",
@@ -304,9 +170,9 @@
       "url": "https://linea.build/blog/yield-boost-is-activated",
       "sourcePage": "https://linea.build/blog",
       "score": 2,
-      "detectedAt": "2026-11-29"
+      "detectedAt": "2026-11-30"
     },
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "liquidcollective-io",
@@ -364,9 +230,9 @@
       "url": "https://www.stakingrewards.com/asset/liquid-staked-eth/about",
       "sourcePage": "https://liquidcollective.io",
       "score": 2,
-      "detectedAt": "2026-11-29"
+      "detectedAt": "2026-11-30"
     },
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "avalonfinance-xyz",
@@ -426,7 +292,7 @@
       "score": 2,
       "detectedAt": "2026-08-18"
     },
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "monad",
@@ -476,7 +342,7 @@
       "Highly speculative",
       "Requires patience and waiting"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "arbitrum-odyssey",
@@ -525,7 +391,7 @@
       "Costs add up across multiple weeks",
       "Reward distribution unclear"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "friend-tech",
@@ -576,7 +442,7 @@
       "Platform may change rules",
       "No official airdrop confirmed"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "layerzero-zro",
@@ -641,7 +507,7 @@
       "Cross-chain bridges have smart contract risk",
       "Competition is high - need to stand out"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "optimism-quests",
@@ -696,7 +562,7 @@
       "May require holding OP tokens",
       "Attestation value uncertain"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "scroll-l2",
@@ -751,7 +617,7 @@
       "Sybil detection may exclude obvious farmers",
       "Gas fees accumulate over time"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "blast-l2",
@@ -806,7 +672,7 @@
       "Points mechanism subject to change",
       "High competition for rewards"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "ambient-finance",
@@ -856,7 +722,7 @@
       "Smart contract risk",
       "Lower liquidity than major DEXs"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "pendle-finance",
@@ -911,7 +777,7 @@
       "Impermanent loss for LPs",
       "Smart contract risk"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "starknet-strk",
@@ -988,7 +854,7 @@
       "Gas fees can add up (budget $50-100 total)",
       "No guarantee of airdrop distribution"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "wormhole",
@@ -1043,7 +909,7 @@
       "Multiple bridge fees",
       "W token already launched - airdrop potential lower"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "manta-pacific",
@@ -1098,7 +964,7 @@
       "Smart contract risks",
       "Reward criteria unclear"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "particle-network",
@@ -1147,7 +1013,7 @@
       "Newer technology - less proven",
       "Airdrop criteria unclear"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "aptos-apt",
@@ -1210,7 +1076,7 @@
       "Quest competition is high",
       "Mainnet fees required"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "base-l2",
@@ -1265,7 +1131,7 @@
       "Speculation-based strategy",
       "May not reward all users"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "polygon-zkevm",
@@ -1320,7 +1186,7 @@
       "Bridge security considerations",
       "POL already distributed - less airdrop potential"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "shardeum",
@@ -1375,7 +1241,7 @@
       "Mainnet launch date uncertain",
       "Token economics not finalized"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "zeta-chain",
@@ -1430,7 +1296,7 @@
       "Bridge security considerations",
       "Reward criteria may change"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "zksync-era",
@@ -1497,7 +1363,7 @@
       "Sybil detection may filter out farmers",
       "Gas fees for bridging"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "aethir",
@@ -1552,7 +1418,7 @@
       "Token conversion rate uncertain",
       "Platform still in development"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "celestia-tia",
@@ -1612,7 +1478,7 @@
       "Validator slashing risks",
       "Ecosystem still developing"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "dydx-v4",
@@ -1672,7 +1538,7 @@
       "Requires active trading and capital",
       "DYDX already launched - retroactive unlikely"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "hyperlane",
@@ -1727,7 +1593,7 @@
       "Airdrop not officially announced",
       "Multiple bridge fees add up"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
   },
   {
     "id": "sui-network",
@@ -1791,6 +1657,140 @@
       "Mainnet activity requires capital",
       "Token already launched - airdrop uncertain"
     ],
-    "lastUpdated": "2026-11-29"
+    "lastUpdated": "2026-11-30"
+  },
+  {
+    "id": "berachain",
+    "name": "Berachain",
+    "token": "BERA",
+    "chain": "Berachain",
+    "status": "ended",
+    "estimatedValue": "$300-1500",
+    "difficulty": "medium",
+    "endDate": "2026-11-30",
+    "officialSite": "https://berachain.com",
+    "officialTwitter": "https://twitter.com/berachain",
+    "description": "Berachain is an EVM-compatible L1 with innovative liquidity proof of stake. Testnet users may qualify for BERA airdrops.",
+    "requirements": [
+      "Use Berachain testnet",
+      "Complete testnet transactions",
+      "Provide liquidity on testnet DEXs",
+      "Engage with community"
+    ],
+    "tutorial": {
+      "steps": [
+        {
+          "title": "Add Berachain testnet to wallet",
+          "description": "Configure MetaMask with Berachain testnet RPC.",
+          "links": [
+            {
+              "text": "Berachain Docs",
+              "url": "https://docs.berachain.com"
+            }
+          ]
+        },
+        {
+          "title": "Get testnet BERA",
+          "description": "Use the Berachain faucet to claim testnet tokens.",
+          "links": [
+            {
+              "text": "Berachain Faucet",
+              "url": "https://artio.faucet.berachain.com"
+            }
+          ],
+          "estimatedCost": "Free"
+        },
+        {
+          "title": "Use testnet dApps",
+          "description": "Swap on BEX DEX, provide liquidity, mint Beras (NFTs), or try other testnet apps.",
+          "links": [
+            {
+              "text": "BEX DEX",
+              "url": "https://artio.bex.berachain.com"
+            }
+          ],
+          "tips": "Testnet participation often rewarded generously"
+        }
+      ]
+    },
+    "risks": [
+      "Testnet only - mainnet launch date TBA",
+      "Airdrop criteria not finalized",
+      "High hype - may be competitive"
+    ],
+    "lastUpdated": "2026-11-30",
+    "latestSignal": {
+      "title": "10xTVL GrowthGrew TVL from $30m to $300m after integrating Proof of Liquidity incentives, with peak TVL of >$1B. Open Dolomite",
+      "summaryZh": "自动检测到 Berachain 官方站点出现新的流动性 / 奖励相关信号，建议优先查看原文并人工确认是否涉及空投、积分、任务或奖励规则更新。",
+      "url": "https://dolomite.io/",
+      "sourcePage": "https://www.berachain.com/",
+      "score": 2,
+      "detectedAt": "2026-07-22"
+    }
+  },
+  {
+    "id": "fuel-network",
+    "name": "Fuel Network",
+    "token": "FUEL",
+    "chain": "Modular Execution Layer",
+    "status": "ended",
+    "estimatedValue": "$300-1500",
+    "difficulty": "hard",
+    "endDate": "2026-11-30",
+    "officialSite": "https://fuel.network",
+    "officialTwitter": "https://twitter.com/FuelLabs",
+    "description": "Fuel is the fastest modular execution layer. Testnet users and developers may qualify for airdrops when mainnet launches.",
+    "requirements": [
+      "Use Fuel testnet",
+      "Complete testnet transactions",
+      "Deploy a Sway smart contract (advanced)",
+      "Provide feedback to developers"
+    ],
+    "tutorial": {
+      "steps": [
+        {
+          "title": "Set up Fuel wallet",
+          "description": "Install the Fuel wallet browser extension and connect to the testnet.",
+          "links": [
+            {
+              "text": "Fuel Wallet",
+              "url": "https://wallet.fuel.network"
+            }
+          ]
+        },
+        {
+          "title": "Get testnet tokens",
+          "description": "Use the Fuel faucet to claim testnet tokens for transactions.",
+          "links": [
+            {
+              "text": "Fuel Faucet",
+              "url": "https://faucet.fuel.network"
+            }
+          ],
+          "estimatedCost": "Free (testnet)"
+        },
+        {
+          "title": "Use Fuel testnet dApps",
+          "description": "Try DEXs, NFT minting, or other testnet apps. Make diverse transactions.",
+          "tips": "Testnet activity often rewarded in crypto"
+        },
+        {
+          "title": "Learn Sway (optional)",
+          "description": "Fuel's smart contract language. Developers deploying contracts may get higher rewards.",
+          "links": [
+            {
+              "text": "Sway Docs",
+              "url": "https://fuellabs.github.io/sway"
+            }
+          ]
+        }
+      ]
+    },
+    "risks": [
+      "Testnet only - no mainnet yet",
+      "Technical knowledge helpful",
+      "Airdrop not officially confirmed"
+    ],
+    "lastUpdated": "2026-11-30"
   }
 ]
